@@ -37,6 +37,7 @@ Does a model's verdict actually follow its stated reasons? The first probe catch
 | Project | About | Repo | Article | Post |
 |---|---|---|---|---|
 | Agent Search Watch | Claude Code's search couldn't open a locked folder but reported no error, and all 20 answers said the answer wasn't there | [repo](https://github.com/sbezjak/agent-search-watch) | [dev.to](https://dev.to/sara_bezjak/claude-codes-search-couldnt-open-a-locked-folder-the-model-said-it-didnt-exist-1i4c) | [LinkedIn](https://lnkd.in/p/d9YFwrMX) |
+| Agent Luck Bias | After reading that a change ended in an outage, the agent lowered its own rating in 24 of 30 reviews, and in none of the 30 where nothing went wrong | [repo](https://github.com/sbezjak/agent-luck-bias) | [dev.to](https://dev.to/sara_bezjak/two-engineers-made-the-same-mistake-my-agent-blamed-the-unlucky-one-2def) | - |
 
 ### Travel stories
 
